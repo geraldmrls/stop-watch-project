@@ -1,0 +1,33 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body>
+
+  <div class="stop-watch-container">
+    <div class="time-container">
+      <span class="hours js-hours">00</span>
+      <span class="colon">:</span>
+      <span class="minutes js-minutes">00</span>
+      <span class="colon">:</span>
+      <span class="seconds js-seconds">00</span>
+    </div>
+
+    <div class="buttons-container">
+      <button class="play-pause-button js-play-pause-button">
+        <img class="play-emoji" src="./svg/play-emoji.svg">
+      </button>
+
+      <button class="reset-button js-reset-button">
+        <img class="reset-emoji" src="./svg/return-emoji.svg">
+      </button>
+    </div>
+  </div>
+
+
+  <script type="module" src="/scripts/stopwatch.js"></script>
+</body>
+</html>

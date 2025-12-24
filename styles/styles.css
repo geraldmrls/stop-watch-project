@@ -1,0 +1,73 @@
+/* Center entire stopwatch on screen */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  font-family: "Courier New", monospace; /* ensures perfect alignment */
+}
+
+/* Container */
+.stop-watch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Time display */
+.time-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 4rem;
+  line-height: 1;      /* fixes colon alignment */
+  color: white;
+
+  gap: 0.3rem;
+  font-weight: bold;
+}
+
+.hours,
+.minutes,
+.seconds,
+.colon{
+  font-weight: bold;
+}
+
+.time-container span {
+  display: flex;
+  align-items: center;  /* ensures vertical alignment inside each span */
+}
+
+/* Buttons */
+.buttons-container {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  background: #222;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover{
+  background: #444444;
+}
+
+button img {
+  width: 30px;
+  height: 30px;
+}
+
+.colon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
